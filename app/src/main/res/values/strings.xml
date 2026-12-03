@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Здоровье</string>
+
+    <string name="title_login">Вход</string>
+    <string name="hint_name">Имя пользователя</string>
+    <string name="hint_password">Пароль</string>
+    <string name="btn_login">Войти</string>
+
+    <string name="menu_user_format">Привет, %1$s</string>
+    <string name="menu_add_record">Добавить</string>
+    <string name="menu_view_list">Список</string>
+    <string name="menu_logout">Выйти</string>
+
+    <string name="title_add_record">Новая запись</string>
+    <string name="hint_record_type">Показатель (шаги, вода, вес)</string>
+    <string name="hint_record_value">Значение</string>
+    <string name="btn_send_api">Загрузить Habit AI</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_back">Назад</string>
+
+    <string name="title_list">Дневник здоровья</string>
+    <string name="btn_add_more">Добавить еще</string>
+    <string name="cd_delete_record">Удалить запись</string>
+
+    <string name="msg_empty_auth">Введите имя и пароль</string>
+    <string name="msg_wrong_password">Неверный пароль</string>
+    <string name="msg_empty_record">Заполните все поля</string>
+    <string name="msg_record_saved">Запись сохранена</string>
+    <string name="msg_record_deleted">Запись удалена</string>
+
+    <string name="api_default_status">Habit AI: готов</string>
+    <string name="api_loading">Запрос к Habit AI...</string>
+    <string name="api_ok_format">API: %1$s</string>
+    <string name="api_saved_format">Последний API: %1$s</string>
+    <string name="api_code_format">API код: %1$d</string>
+    <string name="msg_api_error">Ошибка сети Habit AI</string>
+</resources>
